@@ -21,7 +21,7 @@ def answer_question(question):
     Context: {context}
     Query: {question}""")
     chain = prompt | llm | StrOutputParser()
-    answer = chain.invoke({"context":{context}, "question": {question}})
+    answer = chain.invoke({"context": context, "question": question})
     return answer, retrieved
 if __name__ == "__main__":
     answer, sources = answer_question("Describe K-Means Clustering Briefly")

@@ -26,7 +26,7 @@ with st.sidebar:
                     st.stop()
                 chunks, total_chunks = chunk_documents(docs, config.chunk_size, config.chunk_overlap)
                 bad = [c for c in chunks if not isinstance(c.page_content, str)]
-                st.write("Total chunks:", total_chunks, "Bad chunks:", len(bad))
+                
                 if bad:
                     st.write("Bad Chunk Type:", type(bad[0].page_content))
                     st.write("Source:", bad[0].metadata)
