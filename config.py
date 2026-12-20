@@ -1,0 +1,10 @@
+chunk_size=1000 
+chunk_overlap=150 
+k=4 
+embedding="sentence-transformers/all-MiniLM-L6-v2"
+model=""
+llm_model="llama3.1:8b"
+temperature=0
+ollama_base_url="http://localhost:11434"
+index_path="storage/faiss_index"
+score_threshold = 1.48

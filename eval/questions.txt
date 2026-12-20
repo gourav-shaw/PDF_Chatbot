@@ -1,0 +1,10 @@
+Describe K-Means Clustering Briefly
+What is Silhouette Score and how to calculate it?
+What is BFS ?
+What is Apple?
+Difference between BFS and DFS
+Whats the need of Standardization ?
+Describe Newton's third Law
+Explain me The Museum Night Patrol Problem
+Applications of finding optimal number of clusters
+Who is Albert Einstein ?
